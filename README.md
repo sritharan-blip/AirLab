@@ -4,7 +4,9 @@
 
 **A hand-controlled physics playground and two original arcade games.** Use an ordinary webcam to grab objects, build structures, run motion experiments, or play with up to four tracked hands. The same app supports mouse and touch. Built for JIT INNOVATE 2026.
 
-## Run AirLab
+**[Open AirLab in your browser](https://sritharan-blip.github.io/AirLab/)**
+
+## Run AirLab locally
 
 1. Install [Node.js](https://nodejs.org/) 22 or newer.
 2. Clone or download the repository, then open a terminal in the project folder.
